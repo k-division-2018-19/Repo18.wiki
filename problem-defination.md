@@ -37,7 +37,7 @@ Based on the weight of other sorting machines|Weight of the machine would be les
 1.Machine must be portable.
 1.Machine should be automatic.
 
-
+***
 
 ### 1.3 Identify constraints 
 1.Machine weight is less than 8kg.
@@ -52,12 +52,16 @@ Problem definition version 1.2
 Devise a gaming machine which weighs less **8kg**.The gaming machine is **portable** system.
 People around age group of **9 and above** can use it.
 
+***
+
 1.4 Establish functions
 
 1.Input can be fed through jockey
 1.output can processed connected to pc
 1.This gaming machine software can either through CD or pendrive
 1.Graphic card is used to display images on screen
+
+***
 
 Problem definition  version 1.3
 
