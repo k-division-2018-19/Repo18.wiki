@@ -10,12 +10,18 @@ https://en.wikipedia.org/wiki/Arcade_game
 ## Different types Of Gaming Machines
 ### Video Games:
 Arcade video games cater to various genres. For example, you can play classic games such as “Space Invaders,” “Frogger,” “Tron” and “Pac-Man” in arcade machines. Arcade machines also house fighting, shooting and racing video games that multiple players can enjoy simultaneously. Titles such as "Tekken," "L.A. Machine Guns" and "Mario Kart Arcade GP" have appeared in arcades. In most cases, you can buy console versions of arcade games for private use.
+![](https://i.ytimg.com/vi/ppefKdcdtIM/maxresdefault.jpg)
 ### Pinball Machines:
 Pinball machines are mechanical games that require you to score points by bouncing a metal ball around a playfield. While older machines only featured a plunger to launch the ball onto the field, later innovations led to the introduction of flippers, which are used to ricochet the ball in different directions. "Humpty Dumpty" was the first pinball machine to feature flippers. "Pin*Bot," "Tales of the Arabian Nights" and "The Addams Family" are a few examples of iconic games.
-
+![](https://i.ytimg.com/vi/IGyHzxxweKs/maxresdefault.jpg)
 ### Redemption Games:
 Redemption games award a certain amount of tickets based on your skill. You usually can redeem the tickets for prizes at a booth in the arcade. "Whac-A-Mole" is a popular redemption game that issues tickets as you hit mechanical moles with a soft mallet. The moles appear sporadically from several holes on the playfield. Skee ball, a game that requires you to roll balls up a slope and into holes, is another redemption game.
-
+![](https://tse1.mm.bing.net/th?id=OIP.1V3YjsoSDDuVKuZmQNoKrQHaFj&pid=15.1&P=0&w=237&h=179)
 ### Merchandise Games:
 Merchandisers are games that offer you a chance to win prizes based on your performance or luck. Merchandisers come in many forms. For example, claw crane games require you to pick prizes out of a machine by using a mechanical claw. The claw has a weak grip, so you must determine which merchandise is easiest to move. In claw crane games, the prizes usually are stuffed animals. However, some merchandise games, such as Stacker -- a game where you align rows of blocks -- offer more expensive prizes, such as DVDs and video games.
-
+![](https://i.pinimg.com/originals/f3/15/c1/f315c174518273730b0ae4d25336af93.jpg)
+## Some DIY Projects On Gaming Machine:
+1.https://www.youtube.com/watch?v=GP3BuYGFd1c
+2.https://www.youtube.com/watch?v=U-3ZU4pzHT8
+3.https://www.youtube.com/watch?v=wlBDWM9Ci3A
+4.https://www.youtube.com/watch?v=oTydZBIGAuk
