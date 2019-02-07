@@ -44,6 +44,16 @@ https://www.youtube.com/watch?v=wlBDWM9Ci3A
 https://www.youtube.com/watch?v=oTydZBIGAuk
 
 ## Components and Sub-components Used:
-### Arduino Mega:
+### 1. Arduino Mega:
  
 The Arduino MEGA ADK is a microcontroller board based on the ATmega2560. It has a USB host interface to connect with Android based phones, based on the MAX3421e IC. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button
+
+![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiNwfXYlqrgAhVDknAKHeC6CDEQjRx6BAgBEAU&url=https%3A%2F%2Fwww.arduino.cc%2Fen%2Fmain%2Fboards&psig=AOvVaw2cYLRViYOUWyGumMTgnbQQ&ust=1549647940675478)
+
+### 2.Oled Display:
+OLED (Organic Light Emitting Diodes) is a flat light emitting technology, made by placing a series of organic thin films between two conductors. When electrical current is applied, a bright light is emitted. OLEDs are emissive display that do not require a backlight and so are thinner and more efficient than LCD displays (which do require a white backlight)
+
+![](https://www.makerlab-electronics.com/my_uploads/2017/07/1.3-I2C-OLED.jpg)
+
+### Stepper Motor:
+
