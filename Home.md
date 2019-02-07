@@ -10,8 +10,6 @@ https://en.wikipedia.org/wiki/Arcade_game
 ## Different types Of Gaming Machines
 ### Video Games:
 Arcade video games cater to various genres. For example, you can play classic games such as “Space Invaders,” “Frogger,” “Tron” and “Pac-Man” in arcade machines. Arcade machines also house fighting, shooting and racing video games that multiple players can enjoy simultaneously. Titles such as "Tekken," "L.A. Machine Guns" and "Mario Kart Arcade GP" have appeared in arcades. In most cases, you can buy console versions of arcade games for private use.
-
-
-
-
 ### Pinball Machines:
+Pinball machines are mechanical games that require you to score points by bouncing a metal ball around a playfield. While older machines only featured a plunger to launch the ball onto the field, later innovations led to the introduction of flippers, which are used to ricochet the ball in different directions. "Humpty Dumpty" was the first pinball machine to feature flippers. "Pin*Bot," "Tales of the Arabian Nights" and "The Addams Family" are a few examples of iconic games.
+
