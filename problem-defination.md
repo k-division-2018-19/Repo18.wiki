@@ -52,7 +52,7 @@ Problem definition version 1.2
 Devise a gaming machine which weighs less **8kg**.The gaming machine is **portable** system.
 People around age group of **9 and above** can use it.
 
-###1.4 Establish functions
+1.4 Establish functions
 
 1.Input can be fed through jockey
 1.output can processed connected to pc
