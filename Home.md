@@ -13,3 +13,9 @@ Arcade video games cater to various genres. For example, you can play classic ga
 ### Pinball Machines:
 Pinball machines are mechanical games that require you to score points by bouncing a metal ball around a playfield. While older machines only featured a plunger to launch the ball onto the field, later innovations led to the introduction of flippers, which are used to ricochet the ball in different directions. "Humpty Dumpty" was the first pinball machine to feature flippers. "Pin*Bot," "Tales of the Arabian Nights" and "The Addams Family" are a few examples of iconic games.
 
+### Redemption Games:
+Redemption games award a certain amount of tickets based on your skill. You usually can redeem the tickets for prizes at a booth in the arcade. "Whac-A-Mole" is a popular redemption game that issues tickets as you hit mechanical moles with a soft mallet. The moles appear sporadically from several holes on the playfield. Skee ball, a game that requires you to roll balls up a slope and into holes, is another redemption game.
+
+### Merchandise Games:
+Merchandisers are games that offer you a chance to win prizes based on your performance or luck. Merchandisers come in many forms. For example, claw crane games require you to pick prizes out of a machine by using a mechanical claw. The claw has a weak grip, so you must determine which merchandise is easiest to move. In claw crane games, the prizes usually are stuffed animals. However, some merchandise games, such as Stacker -- a game where you align rows of blocks -- offer more expensive prizes, such as DVDs and video games.
+
