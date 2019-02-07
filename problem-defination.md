@@ -1,9 +1,15 @@
 
 ***
 1.Designers:Namratha,poorvi,
-2.clients:guides
+2.clients:guides.
+
+
+
+
+
+
 |Questions|Answers|Helps|
-|--------|------------|----------|
+|---------|-------|-----|
 |For what purpose do you use gaming machine?|It is used for entertainment purpose|Objective|
 |What are the types of gaming machines?|The types of gaming machines are:video games,pinball machine,redemption games,merchandise game|objective|
 |When were the arcades games initially games invented?|Arcade games were initially invented in late 1970's|constraint|
@@ -15,9 +21,9 @@
 
 
 ***
-## From the basic survey and interac## tion with customer
+## From the basic survey and interaction with customer
 |observation and from Lit.survey.|Requirements|
-|-------------------|------------|
+|--------------------------------|------------|
 |Based on the cost of other gaming machines|Cost of the machine is around 3500-4000|
 Based on the weight of other sorting machines|Weight of the machine would be less than 8kg|
 
@@ -34,11 +40,19 @@ Based on the weight of other sorting machines|Weight of the machine would be les
 1.people of age group 9 and above can use.
 1. cost of the would be around 3500-4000.
 
+***
+
 Problem definition version 1.2
+
+
 Devise a gaming machine which weighs less **8kg**.The gaming machine is **portable** system.
 People around age group of **9 and above** can use it.
 
+***
+
 Problem definition  version 1.3
+
+
 Devise a plan of gaming machine which is **portable**.The gaming machine is of ** 5-6 types**.The gaming machine weighs nearly **less than 8kg**.
 
 
