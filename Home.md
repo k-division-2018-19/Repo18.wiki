@@ -31,13 +31,17 @@ Merchandisers are games that offer you a chance to win prizes based on your perf
 
 ## Some DIY Projects On Gaming Machine:
 
-1.https://www.youtube.com/watch?v=GP3BuYGFd1c
+1.Casino Slot Machine
+https://www.youtube.com/watch?v=GP3BuYGFd1c
 
-2.https://www.youtube.com/watch?v=U-3ZU4pzHT8
+2.Jackpot Machine
+https://www.youtube.com/watch?v=U-3ZU4pzHT8
 
-3.https://www.youtube.com/watch?v=wlBDWM9Ci3A
+3.Gumball Game Machine
+https://www.youtube.com/watch?v=wlBDWM9Ci3A
 
-4.https://www.youtube.com/watch?v=oTydZBIGAuk
+4.Arcade Machine
+https://www.youtube.com/watch?v=oTydZBIGAuk
 
 ## Components and Sub-components Used:
 ### Arduino Mega:
