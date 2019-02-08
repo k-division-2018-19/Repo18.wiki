@@ -75,14 +75,16 @@ SL NO.|CONSTRAINTS
 
 ### Problem definition version 1.2
 
-The Gaming machine should be user friendly and portable.This should not be costly and durable for long period .It should be highly efficient and should be used by multiplayers .It should be an entertaining game.It should run on electricity as well.The games are played by youngsters
+The Gaming machine should be user friendly and portable.This should not be costly and durable for long period .It should be highly efficient and should be used by multiplayers .It should be an entertaining game.It should run on electricity as well.The games are played by youngsters.and the weight of machine should be less so that it can be portable.
  
 ## 1.3 Establish Functions
 SL NO.|FUNCTIONS
 -|-
 1.|To construct the game machine which involves multiplayer.
 2.|Maintainance of machine should not be complicated.
+3.|Automatic or manual both are prefered.
+4.|Only one game is preferred.
 
 ### Problem definition version 1.3
 
-To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. Machine should be cost efficient,we should get a best machine in less price maximum 4000. The game should run for longer time. The game machine should involve a multiplayers. The game machine is played by youngsters .Maintenance of machine should not be complicated.
+To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. Machine should be cost efficient,we should get a best machine in less price maximum 4000. The game should run for longer time. The game machine should involve a multiplayers. The game machine is played by youngsters .Maintenance of machine should not be complicated.Automatic or manual both are preferred and only one game in a machine is enough.
