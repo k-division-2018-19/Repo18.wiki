@@ -1,78 +1,86 @@
 
-***
-1.Designers:Namratha,poorvi,prajwal,niteeshkumar
 
+## Designers:
+### Clients
+1. Poorvi.N.K
+2. Namratha.J
 
-2.clients:guides.
+### Users:
+1. Prajwal
+2. Niteesh
 
+### Table 1.Identifying Objectives, Constraints and Functions
 
+Sl.no.|Questions such as|This questions helps the designer to
+-|-|-
+ 1|What is the main purpose of machine?|Establish client's objectives
+2|What should be the efficiency of the machine?|Establish client's objectives
+3|Do you need a portable machine?|Establish client's objectives
+4|How should the machine run (on electricity/battery power)?|Establish client's objectives
+5|What is the budget for this machine?|Identify constraint
+6|How long should one game run?|Identify constraint
+7|What should be the minimum number of players?|Identify constraint
+8|Would you wish to support more than two players on the game machine?|Establish function
+9|Would you prefer a low maintenance machine?|Establish function
 
+## Identifying Requirements
 
+Observation and from Lit.Survey|Requirements
+-|-
+Duration of Game machine working |The game should run for minimum 5 minutes.
+The cost of Game Machine should be less | The maximum cost is Rs.4000.
+Game machine should involve multiplayer|Two players.
+Remark of the clients|Machine should be low maintenance.
 
+## 1.1 Identify client's objectives
+Step 1:Prepare a list of design objectives
 
-|Questions|Answers|Helps|
-|---------|-------|-----|
-|For what purpose do you use gaming machine?|It is used for entertainment purpose|Objective|
-|What are the types of gaming machines?|The types of gaming machines are:video games,pinball machine,redemption games,merchandise game|objective|
-|When were the arcades games initially games invented?|Arcade games were initially invented in late 1970's|constraint|
-|Should the gaming machine be portable?|Yes the gaming machine should be portable|objective|
-|What should be the weight of gaming machine?|The weight of the gaming machine would be less than 8kg|constraint|
-|What is the budget of your gaming machine?|Around 3500-4000|constraint|
-|Do you want the machine to be manual or automatic?|The gaming machine is automatic|objective|
-|Around what age group pf people can use this gaming machine?|People around age of 9 and above can use|constraint|
-|Where do you find these gaming machines?|They are installed in public places such as restaurants and amusement arcades etc|objective|
-|what is the source of input?|Input can be fed though jockey|objective| 
-|What is the source of  output?|Output can processed  through connected to pc|
-|How are the images displayed on screen?|Images are displayed on screen using graphic card connected to motherboard|
+SL NO.|OBJECTIVES
+-|-
+1|The machine should offer an entertaining game.
+2|The game machine should be highly efficient.
+3|The game machine should be a portable one and shouldn't remain fixed to ground.
+4|The machine should run on electricity.
 
-
-***
-## From the basic survey and interaction with customer
-|observation and from Lit.survey.|Requirements|
-|--------------------------------|------------|
-|Based on the cost of other gaming machines|Cost of the machine is around 3500-4000|
-Based on the weight of other sorting machines|Weight of the machine would be less than 8kg|
-
-***
-## List of design objectives
-
-1.Machine must be portable.
-1.Machine should be automatic.
-
-***
-
-### 1.3 Identify constraints 
-1.Machine weight is less than 8kg.
-1.people of age group 9 and above can use.
-1. cost of the would be around 3500-4000.
-
-***
-
-Problem definition version 1.2
-
-
-Devise a gaming machine which weighs less **8kg**.The gaming machine is **portable** system.
-People around age group of **9 and above** can use it.
-
-***
-
-1.4 Establish functions
-
-1.Input can be fed through jockey
-1.output can processed connected to pc
-1.This gaming machine software can either through CD or pendrive
-1.Graphic card is used to display images on screen
-
-***
-
-Problem definition  version 1.3
-
-
-Devise a plan of gaming machine which is **portable**.The gaming machine is of ** 5-6 types**.The gaming machine weighs nearly **less than 8kg**.The input is fed through **jockey**.The output is displayed connected to a pc**screen**.The images are displayed on screen using **graphic card**.
-
-
-
+## 1.2 Prioritize the identified design objectives
  
+Priority among various objects is set through a technique called Pair-wise Comparison Chart(PCC)
 
+OBJECTIVES|Machine should offer an entertaining game|Game machine should be highly efficient|Game machine should be portable|TOTAL
+-|-|-|-|-
+Machine should offer an entertaining game|-|1|1|2
+Game machine should be highly efficient|0|-|1|1
+Game machine should be portable|0|0|-|0
 
- 
+Rank the objectives in order of decreasing value of importance and the list is:
+
+1. Machine should offer an entertaining game.
+2. Game machine should be highly efficient.
+3. Game machine should be portable.
+
+### Problem definition version 1.1
+
+**Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:**
+
+To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity.
+
+## 1.2 Identify constraints
+SL NO.|CONSTRAINTS
+-|-
+1.| The maximum cost invested for the game machine should be 4000 rupees.
+2.|The game should run for at least 5 minutes.
+3.| The game machine should involve multiplayers. 
+
+### Problem definition version 1.2
+
+To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should involve a multiplayers. 
+
+## 1.3 Establish Functions
+SL NO.|FUNCTIONS
+-|-
+1.|To construct the game machine so as to offer game for two players.
+2.|The game machine requires low maintenance.
+
+### Problem definition version 1.3
+
+To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should involve a multiplayers. The game machine is constructed so as to offer game for two players and the game machine requires low maintenance effort.
