@@ -62,3 +62,4 @@ A NEMA 17 stepper motor is a stepper motor with a 1.7 x 1.7 inch (43.18 x 43.18 
 
 ![](https://www.robotshop.com/media/files/images/12v-17a-416oz-geared-bipolar-stepper-motor-large.jpg)
 
+
