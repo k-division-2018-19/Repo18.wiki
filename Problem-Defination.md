@@ -11,18 +11,19 @@
 
 ### Table 1.Identifying Objectives, Constraints and Functions
 
-Sl.no.|Questions such as|This questions helps the designer to
--|-|-
- 1|What do you want machine to do?|Establish client's objectives
-2|What should be the efficiency of the machine?|Establish client's objectives
-3|Machine should be portable or non-portable?|Establish client's objectives
-4|Game is played by what age group?|Establish client's objectives
-5|What is the budget for this machine?|Identify constraint
-6|what should be the duration of game?|Identify constraint
-7|What should be the minimum number of players?|Identify constraint
-8|Would you wish to support more than two players on the game machine?|Establish function
-9|Would you prefer a low maintenance machine?|Establish function
-
+Sl.no.|Questions such as|Answers|This questions helps the designer to
+-|-|-|-
+ 1|What do you want machine to do?|The main purpose of machine is entertainment|Establish client's objectives
+2|What should be the efficiency of the machine?|High efficiency|Establish client's objectives
+3|Machine should be portable or non-portable?|It should be portable|Establish client's objectives
+4|Game is played by what age group?|Mainly played by youngsters|Establish client's objectives
+5|What is the budget for this machine?|Maximum 4000|Identify constraint
+6|what should be the duration of game?|Minimum 5 minutes|Identify constraint
+7|What should be the minimum number of players?|Atleast two players|Identify constraint
+8|What would be the weight of machine?|It would weigh less than 6kg|Identify constraint
+9|Would you wish to support more than two players on the game machine?|Yes atleast two players|Establish function
+10|Would you prefer a low maintenance machine?|Yes we prefer a low maintainance machine|Establish function
+11|The machine should be automatic or manual?|Both are preferable|Established function
 ## Identifying Requirements
 
 Observation from Lit.Survey|Requirements
