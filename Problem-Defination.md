@@ -16,7 +16,7 @@ Sl.no.|Questions such as|This questions helps the designer to
  1|What is the main purpose of machine?|Establish client's objectives
 2|What should be the efficiency of the machine?|Establish client's objectives
 3|Do you need a portable machine?|Establish client's objectives
-4|How should the machine run (on electricity/battery power)?|Establish client's objectives
+4|Game is played by what age group(on electricity/battery power)?|Establish client's objectives
 5|What is the budget for this machine?|Identify constraint
 6|How long should one game run?|Identify constraint
 7|What should be the minimum number of players?|Identify constraint
@@ -68,12 +68,12 @@ To design a portable game machine. The game machine should offer an entertaining
 SL NO.|CONSTRAINTS
 -|-
 1.| The maximum cost invested for the game machine should be 4000 rupees.
-2.|The game should run for at least 5 minutes.
+2.|The game is played by youngsters.
 3.| The game machine should involve multiplayers. 
 
 ### Problem definition version 1.2
 
-The Gaming machine should be user friendly and portable.This should not be costly and durable for 5mins atleast.It should be highly efficient and should be used by multiplayers .It should be an entertaining game.It should run on electricity as well.
+The Gaming machine should be user friendly and portable.This should not be costly and durable for 5mins atleast.It should be highly efficient and should be used by multiplayers .It should be an entertaining game.It should run on electricity as well.The games are played by youngsters
  
 ## 1.3 Establish Functions
 SL NO.|FUNCTIONS
@@ -83,4 +83,4 @@ SL NO.|FUNCTIONS
 
 ### Problem definition version 1.3
 
-To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. Machine should be cost efficient,we should get a best machine in less price maximum 4000. The game should run for at least 5 minutes. The game machine should involve a multiplayers. The game machine is constructed so as to offer game for two players and the game machine requires low maintenance effort.
+To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. Machine should be cost efficient,we should get a best machine in less price maximum 4000. The game should run for at least 5 minutes. The game machine should involve a multiplayers. The game machine is played by youngsters .Maintenance of machine should not be complicated and should be played by youngsters
