@@ -20,7 +20,7 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 5|What is the budget for this machine?|Maximum 4000|Identify constraint
 6|what should be the duration of game?|Minimum 5 minutes|Identify constraint
 7|What should be the minimum number of players?|Atleast two players|Identify constraint
-8|What would be the weight of machine?|It would weigh less than 6kg|Identify constraint
+8|What would be the weight of machine?|It would weigh less than 2kg|Identify constraint
 9|Would you wish to support more than two players on the game machine?|Yes atleast two players|Establish function
 10|Would you prefer a low maintenance machine?|Yes we prefer a low maintainance machine|Establish function
 11|The machine should be automatic or manual?|Both are preferable|Establish function
