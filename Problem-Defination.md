@@ -25,7 +25,7 @@ Sl.no.|Questions such as|This questions helps the designer to
 
 ## Identifying Requirements
 
-Observation and from Lit.Survey|Requirements
+Observation from Lit.Survey|Requirements
 -|-
 Duration of Game machine working |The game should run for minimum 5 minutes.
 The cost of Game Machine should be less | The maximum cost is Rs.4000.
@@ -83,4 +83,4 @@ SL NO.|FUNCTIONS
 
 ### Problem definition version 1.3
 
-To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. Machine should be cost efficient,we should get a best machine in less price maximum 4000. The game should run for at least 5 minutes. The game machine should involve a multiplayers. The game machine is played by youngsters .Maintenance of machine should not be complicated and should be played by youngsters
+To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. Machine should be cost efficient,we should get a best machine in less price maximum 4000. The game should run for at least 5 minutes. The game machine should involve a multiplayers. The game machine is played by youngsters .Maintenance of machine should not be complicated.
