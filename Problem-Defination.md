@@ -16,7 +16,7 @@ Sl.no.|Questions such as|This questions helps the designer to
  1|What is the main purpose of machine?|Establish client's objectives
 2|What should be the efficiency of the machine?|Establish client's objectives
 3|Do you need a portable machine?|Establish client's objectives
-4|Game is played by what age group(on electricity/battery power)?|Establish client's objectives
+4|Game is played by what age group?|Establish client's objectives
 5|What is the budget for this machine?|Identify constraint
 6|How long should one game run?|Identify constraint
 7|What should be the minimum number of players?|Identify constraint
