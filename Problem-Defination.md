@@ -16,15 +16,16 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
  1|What do you want machine to do?|The main purpose of machine is entertainment|Establish client's objectives
 2|What should be the efficiency of the machine?|High efficiency|Establish client's objectives
 3|Machine should be portable or non-portable?|It should be portable|Establish client's objectives
-4|Game is played by what age group?|Mainly played by youngsters|Establish client's objectives
+4|Would you prefer to run multiple games on machine?|No|Establish client's objectives
+4|Game is played by what age group?|Mainly played by youngsters of age group 13-19|Identify constraint
 5|What is the budget for this machine?|Maximum 4000|Identify constraint
 6|what should be the duration of game?|Minimum 5 minutes|Identify constraint
-7|What should be the minimum number of players?|Atleast two players|Identify constraint
-8|What would be the weight of machine?|It would weigh less than 2kg|Identify constraint
-9|Would you wish to support more than two players on the game machine?|Yes atleast two players|Establish function
-10|Would you prefer a low maintenance machine?|Yes we prefer a low maintainance machine|Establish function
-11|The machine should be automatic or manual?|Both are preferable|Establish function
-12|Would you prefer to run multiple games on machine?|No|Establish function
+7|What should be the minimum number of players?|At least two players|Identify constraint
+8|What would be the weight of machine?|It would weigh less than 6 kg|Identify constraint
+9|How to remind the user about time duration?|By setting up an alarm|Establish function
+10|How would you reduce the heat of the machine after usage for long time?|Using graphic chips|Establish function
+11|What would be the source of input?|Using a keyboard or jockey|Establish function
+12.|What would be the source of output?|Connected to screen of a pc|Establish function
 ## Identifying Requirements
 
 Observation from Lit.Survey|Requirements
@@ -42,7 +43,7 @@ SL NO.|OBJECTIVES
 1|The machine should offer an entertaining game.
 2|The game machine should be highly efficient.
 3|The game machine should be a portable one..
-4|The machine should work on electricity.
+4|Runs a single game.
 
 ## 1.2 Prioritize the identified design objectives
  
@@ -71,7 +72,8 @@ SL NO.|CONSTRAINTS
 -|-
 1.| The maximum cost should not exceeed 3000-4000 rupees.
 2.|The game is played by youngsters.
-3.| The game machine should involve multiplayers. 
+3.| The game machine should involve atleast involve 2-3 players
+4. 
 
 ### Problem definition version 1.2
 
