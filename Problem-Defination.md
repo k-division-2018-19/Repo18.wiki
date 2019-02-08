@@ -23,7 +23,8 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 8|What would be the weight of machine?|It would weigh less than 6kg|Identify constraint
 9|Would you wish to support more than two players on the game machine?|Yes atleast two players|Establish function
 10|Would you prefer a low maintenance machine?|Yes we prefer a low maintainance machine|Establish function
-11|The machine should be automatic or manual?|Both are preferable|Established function
+11|The machine should be automatic or manual?|Both are preferable|Establish function
+12|Would you prefer to run multiple games on machine?|No|Establish function
 ## Identifying Requirements
 
 Observation from Lit.Survey|Requirements
