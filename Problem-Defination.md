@@ -73,8 +73,8 @@ SL NO.|CONSTRAINTS
 
 ### Problem definition version 1.2
 
-To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. The maximum cost invested for the game machine should be 4000 rupees. The game should run for at least 5 minutes. The game machine should involve a multiplayers. 
-
+The Gaming machine should be user friendly and portable.This should not be costly and durable for 5mins atleast.It should be highly efficient and should be used by multiplayers .It should be an entertaining game.
+ 
 ## 1.3 Establish Functions
 SL NO.|FUNCTIONS
 -|-
