@@ -63,3 +63,8 @@ A NEMA 17 stepper motor is a stepper motor with a 1.7 x 1.7 inch (43.18 x 43.18 
 ![](https://www.robotshop.com/media/files/images/12v-17a-416oz-geared-bipolar-stepper-motor-large.jpg)
 
 
+### A4988 Stepper driver:
+
+Based on Allegro’s A4988 microstepping bipolar stepper motor driver. The driver features adjustable current limiting, overcurrent and overtemperature protection, and five different microstep resolutions (down to 1/16-step). It operates from 8 – 35 V and can deliver up to approximately 1 A per phase without a heat sink or forced air flow (it is rated for 2 A per coil with sufficient additional cooling). 
+
+![](https://potentiallabs.com/cart/image/cache/catalog/3D%20Printer%20Parts/A4988%20driver%20green%20module-800x800.jpg)
