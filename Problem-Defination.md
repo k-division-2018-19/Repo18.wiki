@@ -17,16 +17,16 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 2|What should be the efficiency of the machine?|High efficiency|Establish client's objectives
 3|Machine should be portable or non-portable?|It should be portable|Establish client's objectives
 4|Would you prefer to run multiple games on machine?|No|Establish client's objectives
-4|Game is played by what age group?|Mainly played by youngsters of age group 13-19|Identify constraint
-5|What is the budget for this machine?|Maximum 4000|Identify constraint
-6|What should be the dimension of the machine?|The dimension should be around 27*27*27|Identify constraint
-7|What should be the minimum number of players?|At least two players|Identify constraint
-8|What would be the weight of machine?|It would weigh less than 6 kg|Identify constraint
-9|How to remind the user about time duration?|By setting up an alarm|Establish function
-10|How would you reduce the heat of the machine after usage for long time?|Using graphic chips|Establish function
-11|How will the game start?|After inserting a coin or coupon |Establish function
-12.|How many attempts does the game permit for the user?|2 attempts|Establish function
-13.|what should be the duration of game?|Minimum 5 minutes|Establish function
+5|Game is played by what age group?|Mainly played by youngsters of age group 13-19|Identify constraint
+6|What is the budget for this machine?|Maximum 4000|Identify constraint
+7|What should be the dimension of the machine?|The dimension should be around '27*27*27'cm|Identify constraint
+8|What should be the minimum number of players?|At least 2-3 players|Identify constraint
+9|What would be the weight of machine?|It would weigh less than 6 kg|Identify constraint
+10|How to remind the user about time duration?|By setting up an alarm|Establish function
+11|How would you reduce the heat of the machine after usage for long time?|Using graphic chips|Establish function
+12|How will the game start?|After inserting a coin or coupon |Establish function
+13.|How many attempts does the game permit for the user?|2 attempts|Establish function
+14.|what should be the duration of game?|Minimum 5 minutes|Establish function
 ## Identifying Requirements
 
 Observation from Lit.Survey|Requirements
