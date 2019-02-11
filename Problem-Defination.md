@@ -26,7 +26,7 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 10|How would you reduce the heat of the machine after usage for long time?|Using graphic chips|Establish function
 11|How will the game start?|After inserting a coin or coupon |Establish function
 12.|How many attempts does the game permit for the user?|2 attempts|Establish function
-13.what should be the duration of game?|Minimum 5 minutes|Establish function
+13.|what should be the duration of game?|Minimum 5 minutes|Establish function
 ## Identifying Requirements
 
 Observation from Lit.Survey|Requirements
