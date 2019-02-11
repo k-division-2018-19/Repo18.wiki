@@ -19,13 +19,14 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 4|Would you prefer to run multiple games on machine?|No|Establish client's objectives
 4|Game is played by what age group?|Mainly played by youngsters of age group 13-19|Identify constraint
 5|What is the budget for this machine?|Maximum 4000|Identify constraint
-6|what should be the duration of game?|Minimum 5 minutes|Identify constraint
+6|What should be the dimension of the machine?|The dimension should be around 27*27*27|Identify constraint
 7|What should be the minimum number of players?|At least two players|Identify constraint
 8|What would be the weight of machine?|It would weigh less than 6 kg|Identify constraint
 9|How to remind the user about time duration?|By setting up an alarm|Establish function
 10|How would you reduce the heat of the machine after usage for long time?|Using graphic chips|Establish function
-11|What would be the source of input?|Using a keyboard or jockey|Establish function
-12.|What would be the source of output?|Connected to screen of a pc|Establish function
+11|How will the game start?|After inserting a coin or coupon |Establish function
+12.|How many attempts does the game permit for the user?|2 attempts|Establish function
+13.what should be the duration of game?|Minimum 5 minutes|Establish function
 ## Identifying Requirements
 
 Observation from Lit.Survey|Requirements
@@ -71,9 +72,10 @@ The game machine should be portable one and to be entertaining so as to attract 
 SL NO.|CONSTRAINTS
 -|-
 1.| The maximum cost should not exceeed 3000-4000 rupees.
-2.|The game is played by youngsters.
+2.|The game is played by youngstersof age group 13-19
 3.| The game machine should involve atleast involve 2-3 players
-4. 
+4.|The dimensions of game machine should be around 27*27*27
+5.|The weight should be less than 6 kg 
 
 ### Problem definition version 1.2
 
@@ -82,10 +84,10 @@ The Gaming machine should be user friendly and portable.This should not be costl
 ## 1.3 Establish Functions
 SL NO.|FUNCTIONS
 -|-
-1.|To construct the game machine which involves multiplayer.
-2.|Maintainance of machine should not be complicated.
-3.|Automatic or manual both are prefered.
-4.|Only one game is preferred.
+1.|Alarm should be setup to indicate the time duration.
+2.|Graphic chip should be installed to reduce the heat of the machine after longtime of usage.
+3.|The game duration should be around 5 minutes.
+4.|Minimum 2 attempts are provided for the user.
 
 ### Problem definition version 1.3
 
