@@ -17,9 +17,9 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 2|What should be the efficiency of the machine?|High efficiency|Establish client's objectives
 3|Machine should be portable or non-portable?|It should be portable|Establish client's objectives
 4|Would you prefer to run multiple games on machine?|No|Establish client's objectives
-5|Game is played by what age group?|Mainly played by youngsters of age group 13-19|Identify constraint
+5|Game is played by what age group?|Mainly played by youngsters of age group 13-19 years|Identify constraint
 6|What is the budget for this machine?|Maximum 4000|Identify constraint
-7|What should be the dimension of the machine?|The dimension should be around '27*27*27'cm|Identify constraint
+7|What should be the dimension of the machine?|The dimension should be around `27cm*27cm*27cm`|Identify constraint
 8|What should be the minimum number of players?|At least 2-3 players|Identify constraint
 9|What would be the weight of machine?|It would weigh less than 6 kg|Identify constraint
 10|How to remind the user about time duration?|By setting up an alarm|Establish function
@@ -72,9 +72,9 @@ The game machine should be portable one and to be entertaining so as to attract 
 SL NO.|CONSTRAINTS
 -|-
 1.| The maximum cost should not exceed 3000-4000 rupees.
-2.|The game is played by youngsters of age group 13-19
+2.|The game is played by youngsters of age group 13-19 years
 3.| The game machine should involve at least involve 2-3 players
-4.|The dimensions of game machine should be around '27*27*27'
+4.|The dimensions of game machine should be around `27cm*27cm*27cm`
 5.|The weight should be less than 6 kg 
 
 ### Problem definition version 1.2
