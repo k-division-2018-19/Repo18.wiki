@@ -71,10 +71,10 @@ The game machine should be portable one and to be entertaining so as to attract 
 ## 1.2 Identify constraints
 SL NO.|CONSTRAINTS
 -|-
-1.| The maximum cost should not exceeed 3000-4000 rupees.
-2.|The game is played by youngstersof age group 13-19
-3.| The game machine should involve atleast involve 2-3 players
-4.|The dimensions of game machine should be around 27*27*27
+1.| The maximum cost should not exceed 3000-4000 rupees.
+2.|The game is played by youngsters of age group 13-19
+3.| The game machine should involve at least involve 2-3 players
+4.|The dimensions of game machine should be around '27*27*27'
 5.|The weight should be less than 6 kg 
 
 ### Problem definition version 1.2
