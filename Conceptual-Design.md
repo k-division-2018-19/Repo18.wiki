@@ -7,3 +7,6 @@ Inputs|Outputs
 | Enter number of players 1/2 | 2. Allowed entered number of players to play| 
 | Insert a coin/card | 3. start the Game|
 | Press the buttons to play | 4. controls the Game|
+
+
+![](https://user-images.githubusercontent.com/47118692/52948638-eb2e2f80-339f-11e9-8d42-4c84832b171d.PNG)
