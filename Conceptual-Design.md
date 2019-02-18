@@ -14,5 +14,6 @@ Inputs|Outputs
 ##Functions
 1.Start
 2.
-### GLASS BOX REPRESENTATION:
+### Function tree:
 ![capture](https://user-images.githubusercontent.com/47118692/52969711-4af3fd00-33d7-11e9-8b12-32cdb08c038c.PNG)
+
