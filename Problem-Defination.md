@@ -52,7 +52,7 @@ Priority among various objects is set through a technique called Pair-wise Compa
 
 OBJECTIVES|Machine should offer an entertaining game|Game machine should be highly efficient|Game machine should be portable|TOTAL
 -|-|-|-|-
-Machine should offer an entertaining game|-|1|-|2
+Machine should offer an entertaining game|-|1|-|1
 Game machine should be highly efficient|0|1|1|2
 Game machine should be portable|0|0|-|0
 
