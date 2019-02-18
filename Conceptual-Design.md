@@ -10,3 +10,8 @@ Inputs|Outputs
 
 
 ![](https://user-images.githubusercontent.com/47118692/52948638-eb2e2f80-339f-11e9-8d42-4c84832b171d.PNG)
+
+##Functions
+1.Start
+2.
+
