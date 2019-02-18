@@ -3,7 +3,7 @@ To design a portable game machine. The game machine should offer an entertaining
 ### list the inputs and outputs of the system and represent black box model:
 Inputs|Outputs
 |------|-------|
-1. Power supply | 1. Switch on the Game
-2. Enter number of players 1/2 | 2. Allowed entered number of players to play 
-3. Insert a coin/card | 3. start the Game
-4. Press the buttons to play | 4. controls the Game
+| Power supply | 1. Switch on the Game|
+| Enter number of players 1/2 | 2. Allowed entered number of players to play| 
+| Insert a coin/card | 3. start the Game|
+| Press the buttons to play | 4. controls the Game|
