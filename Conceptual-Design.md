@@ -11,12 +11,16 @@ Inputs|Outputs
 ### BLACK BOX REPRESENTATION:
 ![](https://user-images.githubusercontent.com/47118692/52948638-eb2e2f80-339f-11e9-8d42-4c84832b171d.PNG)
 
-##Functions
-1.Start
-2.
+## Functions
+1.Start of game
+2.In game
+3.End of game
+
 ### Function tree:
 ![capture](https://user-images.githubusercontent.com/47118692/52969711-4af3fd00-33d7-11e9-8b12-32cdb08c038c.PNG)
 
 ### GLASS BOX REPRESENTATION:
 ![2](https://user-images.githubusercontent.com/47118692/52990384-fb8ceb80-342d-11e9-9d04-8664afa92811.PNG)
 
+### CONCEPT 1:
+![](![whatsapp image 2019-02-18 at 10 46 11 pm](https://user-images.githubusercontent.com/47118692/52999295-6567be00-344b-11e9-8fb1-48566d9bda5f.jpeg))
