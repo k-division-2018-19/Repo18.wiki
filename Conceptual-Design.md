@@ -30,3 +30,6 @@ Inputs|Outputs
 
 ### CONCEPT 3:
 ![](![whatsapp image 2019-02-19 at 11 22 34 am](https://user-images.githubusercontent.com/47118692/53000143-b8427500-344d-11e9-8dbb-a6d392c428b0.jpeg))
+
+### CONCEPT 4:
+(![whatsapp image 2019-02-19 at 11 31 16 am](https://user-images.githubusercontent.com/47118692/53000485-85e54780-344e-11e9-8e12-d84b4ff4701e.jpeg))
