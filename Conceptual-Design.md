@@ -25,9 +25,9 @@ Inputs|Outputs
 ###Morphological chart:
 sr.no|Functions|Mean 1|Mean 2|Mean 3|
 |-|-|-|-|-|
-1.|Game play|LCD Screen||Sound effect|
+1.|Game play|LCD Screen|TFT display|Sound effect|
 2.|Controlling|Touch|keyboard|jockey|
-3.|score display|
+3.|score and music |text|speakers|beep sound|
 
 ### CONCEPT 1:
 ![](![whatsapp image 2019-02-18 at 10 46 11 pm](https://user-images.githubusercontent.com/47118692/52999295-6567be00-344b-11e9-8fb1-48566d9bda5f.jpeg))
