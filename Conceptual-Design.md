@@ -24,7 +24,7 @@ Inputs|Outputs
 
 ###Morphological chart:
 sr.no|Functions|Mean 1|Mean 2|Mean 3|
------|---------|------|------|------|
+-|-|-|-|-|
 1.|Game play|LCD Screen||Sound effect|
 2.|Controlling|Touch|keyboard|jockey|
 3.|score display|
