@@ -17,17 +17,26 @@
 |Portable|6|Datum|-|++|0|
 |Controlling|8|Datum|++|+|+|
 |Cost|5|Datum|--|++|+|
-|(+)Score||0|20|47|0|
-|(-)score||||||
-|Total score||||||
+|(+)Score||0|16|53|13|
+|(-)score||0|16|0|0|
+|Total score||0|0|53|13|
 ### Justification of PUGH chart
 |Design No.|Objective|Score|Justification|
+|-|-|-|-|
 |1|Gaming|D||
 |-|Portable|D||
 |-|Controlling|D||
 |-|Cost|D||
-|2|Gaming|||
-|-|Portable|D||
-|-|Controlling|D||
-|-|Cost|D||
+|2|Gaming|0||
+|-|Portable|-6|It is very and large|
+|-|Controlling|16|It is very easy to control on touch|
+|-|Cost|-10|The components are costly|
+|3|Gaming|0||
+|-|Portable|12|It can easily fit anywhere and light in weight|
+|-|Controlling|8|Controlled by sensors while moving|
+|-|Cost|10|The components are cheap so its cost efficient|
+|4|Gaming|0||
+|-|Portable|0||
+|-|Controlling|8|Controlled by wired joystick|
+|-|Cost|5|The cost of joystick is high than other components|
 
