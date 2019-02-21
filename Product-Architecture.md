@@ -39,9 +39,52 @@
 |-|Portable|0||
 |-|Controlling|8|Controlled by wired joystick|
 |-|Cost|5|The cost of joystick is high than other components|
+
 ## List of subsystems:
 |sl.no.|Subsystem|
 |-|-|
 |1|Start of game|
 |2|Game in process|
 |3|End of Game|
+
+#System Interaction Table 
+System Interaction 1
+
+<br>|Subsystem 2|Subsystem 3
+-|-|-
+Energy interaction|NO     |NO     
+Data Interaction  |YES     |YES     
+Material Interaction|   NO|NO        
+Spatial Interaction|   YES | YES  
+ ###  JUSTIFICATION
+ System one activates both the other subsystem.All the subsystems are interconnected.  
+   
+
+System Interaction 2 
+
+<br>|Subsystem 1|Subsystem 3
+-|-|-
+Energy interaction|NO     |NO     
+Data Interaction  |NO     |YES     
+Material Interaction|   NO|NO        
+Spatial Interaction|   YES | YES
+        
+ ### JUSTIFICATION
+ System two feeds the data to third subsystem i.e controlling  based upon game play. All the subsystems are interconnected.  
+   
+
+
+System Interaction 3 
+
+<br>|Subsystem 1|Subsystem 2
+-|-|-
+Energy interaction|NO     |NO     
+Data Interaction  |NO     |YES     
+Material Interaction|   NO|NO        
+Spatial Interaction|   YES | YES        
+    
+ 
+### JUSTIFICATION
+ System three feeds back  the data to second  subsystem i.e display  based upon game play. All the subsystems are interconnected .
+
+# CLUSTERING OF SUBSYSTEMS
