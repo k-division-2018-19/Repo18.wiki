@@ -3,17 +3,16 @@ To design a portable game machine. The game machine should offer an entertaining
 ### list the inputs and outputs of the system and represent black box model:
 Inputs|Outputs
 |------|-------|
-| Power supply | 1. Switch on the Game|
-| Enter number of players 1/2 | 2. Allowed entered number of players to play| 
-| Insert a coin/card | 3. start the Game|
-| Press the buttons to play | 4. controls the Game|
+| Power supply | 1. Screen display|
+| Enter number of players:1 | 2. Allowed entered number of players to play| 
+| Press the buttons to play | 3. controls the Game|
 
 ### BLACK BOX REPRESENTATION:
 ![](https://user-images.githubusercontent.com/47118692/52948638-eb2e2f80-339f-11e9-8d42-4c84832b171d.PNG)
 
 ## Functions
 1.Start of game
-2.In game
+2.Game play
 3.End of game
 
 ### Function tree:
