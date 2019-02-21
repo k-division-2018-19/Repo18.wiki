@@ -39,4 +39,8 @@
 |-|Portable|0||
 |-|Controlling|8|Controlled by wired joystick|
 |-|Cost|5|The cost of joystick is high than other components|
-
+## List of subsystems:
+|sl.no.|Subsystem|
+|1|Start of game|
+|2|Game in process|
+|3|End of Game|
