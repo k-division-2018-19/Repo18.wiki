@@ -7,8 +7,8 @@
 |Objectives|Weightage|
 |-|-|
 |Gaming|9|
-|Portable|8|
-|Entertainment|6|
+|Portable|6|
+|Entertainment|8|
 |Safety|5|
 ### PUGH Chart
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
