@@ -88,3 +88,5 @@ Spatial Interaction|   YES | YES
  System three feeds back  the data to second  subsystem i.e display  based upon game play. All the subsystems are interconnected .
 
 # CLUSTERING OF SUBSYSTEMS
+![cluster](https://user-images.githubusercontent.com/47118692/53194844-5dba3c00-363a-11e9-8108-0bc63d4f6501.PNG)
+
