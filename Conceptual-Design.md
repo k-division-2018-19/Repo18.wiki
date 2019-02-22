@@ -8,8 +8,7 @@ Inputs|Outputs
 | Press the buttons to play | 3. controls the Game|
 
 ### BLACK BOX REPRESENTATION:
-![](https://user-images.githubusercontent.com/47118692/52948638-eb2e2f80-339f-11e9-8d42-4c84832b171d.PNG)
-
+![](![capture black](https://user-images.githubusercontent.com/47351417/53232979-474fc700-36b2-11e9-9c12-17ad51c91532.PNG))
 ## Functions
 1.Start of game
 
