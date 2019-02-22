@@ -14,19 +14,18 @@
 Sl.no.|Questions such as|Answers|This questions helps the designer to
 -|-|-|-
  1|What do you want machine to do?|The main purpose of machine is entertainment|Establish client's objectives
-2|What should be the efficiency of the machine?|High efficiency|Establish client's objectives
+2|What type of machine you prefer?|User friendly|Establish client's objectives
 3|Machine should be portable or non-portable?|It should be portable|Establish client's objectives
 4|Would you prefer to run multiple games on machine?|No|Establish client's objectives
 5|Game is played by what age group?|Mainly played by youngsters of age group 13-19 years|Identify constraint
 6|What is the budget for this machine?|Maximum 4000|Identify constraint
 7|What should be the dimension of the machine?|The dimension should be around `27cm*27cm*27cm`|Identify constraint
-8|What should be the minimum number of players?|At least 2-3 players|Identify constraint
+8|What should be the minimum number of players?|Maximum 2players|Identify constraint
 9|What would be the weight of machine?|It would weigh less than 6 kg|Identify constraint
-10|How to remind the user about time duration?|By setting up an alarm|Establish function
-11|How would you reduce the heat of the machine after usage for long time?|Using graphic chips|Establish function
-12|How will the game start?|After inserting a coin or coupon |Establish function
+10|what should be means of activation?|Use coin/card|Establish function
+12|How should machine should indicate game ending?|After inserting a coin or coupon |Establish function
 13.|How many attempts does the game permit for the user?|2 attempts|Establish function
-14.|what should be the duration of game?|Minimum 5 minutes|Establish function
+14.|what should be means of controlling?|Minimum 5 minutes|Establish function
 ## Identifying Requirements
 
 Observation from Lit.Survey|Requirements
