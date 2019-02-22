@@ -12,14 +12,17 @@ Inputs|Outputs
 
 ## Functions
 1.Start of game
-2.Game play
+
+2.Game in process
+
 3.End of game
 
 ### Function tree:
-![capture](https://user-images.githubusercontent.com/47118692/52969711-4af3fd00-33d7-11e9-8b12-32cdb08c038c.PNG)
+![](![new funct tree](https://user-images.githubusercontent.com/47118692/53220498-d517bc00-368a-11e9-8d13-7b368a8c4f91.png))
 
 ### GLASS BOX REPRESENTATION:
 ![](![new glass box](https://user-images.githubusercontent.com/47118692/53220399-53c02980-368a-11e9-98ac-4ea14abaa275.png))
+
 ### Morphological chart:
 |sr.no|Functions|Mean 1|Mean 2|Mean 3|
 |-|-|-|-|-|
