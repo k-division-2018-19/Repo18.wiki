@@ -47,6 +47,9 @@
 |2|Game in process|
 |3|End of Game|
 
+### SELECTED DESIGN
+![](![imp 4](https://user-images.githubusercontent.com/47118692/53220250-89184780-3689-11e9-818f-7b7ad985468e.jpeg))
+
 #System Interaction Table 
 System Interaction 1
 
