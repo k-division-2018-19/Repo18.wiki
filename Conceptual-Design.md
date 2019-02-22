@@ -29,9 +29,10 @@ Inputs|Outputs
 |3.|score and music |text|speakers|beep sound|
 
 ### CONCEPT 1:
-
+![](![imp 2](https://user-images.githubusercontent.com/47118692/53219693-fc6c8a00-3686-11e9-8998-169860013c8a.jpeg))
 
 ### CONCEPT 2:
+
 ### CONCEPT 3:
 
 
