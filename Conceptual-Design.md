@@ -32,6 +32,7 @@ Inputs|Outputs
 ![](![imp 2](https://user-images.githubusercontent.com/47118692/53219693-fc6c8a00-3686-11e9-8998-169860013c8a.jpeg))
 
 ### CONCEPT 2:
+![imp](https://user-images.githubusercontent.com/47118692/53220082-b6182a80-3688-11e9-8570-7546381000ab.jpeg)
 
 ### CONCEPT 3:
 ![](![imp 4](https://user-images.githubusercontent.com/47118692/53220003-528dfd00-3688-11e9-8e13-a4bf00bc89b8.jpeg))
