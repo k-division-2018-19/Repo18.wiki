@@ -41,28 +41,28 @@ Step 1:Prepare a list of design objectives
 SL NO.|OBJECTIVES
 -|-
 1|The machine should offer an entertaining game.
-2|The game machine should be highly efficient.
+2|The game machine should be user friendly.
 3|The game machine should be a portable one..
-4|Runs a single game.
+
 
 ## 1.2 Prioritize the identified design objectives
  
 Priority among various objects is set through a technique called Pair-wise Comparison Chart(PCC)
 
-OBJECTIVES|Machine should offer an entertaining game|Game machine should be highly efficient|Game machine should be portable|TOTAL
+OBJECTIVES|Machine should offer an entertaining game|Game machine should be user friendly|Game machine should be portable|TOTAL
 -|-|-|-|-
 Machine should offer an entertaining game|-|1|-|1
-Game machine should be highly efficient|0|1|1|2
+Game machine should be user friendly|0|1|1|2
 Game machine should be portable|0|0|-|0
 
 Rank the objectives in order of decreasing value of importance and the list is:
 
 1. Machine should offer an entertaining game.
-2. Game machine should be highly efficient.
+2. Game machine should be user friendly.
 3. Game machine should be portable.
 
 ### Problem definition version 1.1
-The game machine should be portable one and to be entertaining so as to attract customers and it should have high efficiency.
+The game machine should be portable one and to be entertaining so as to attract customers and it should have user friendly.
 
 **Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:**
 
@@ -78,14 +78,14 @@ SL NO.|CONSTRAINTS
 
 ### Problem definition version 1.2
 
-The Gaming machine should be user friendly and portable.This should not be costly and durable for long period .It should be highly efficient and should be used by multiplayers .It should be an entertaining game.It should run on electricity as well.The games are played by youngsters.and the weight of machine should be less so that it can be portable.
+The Gaming machine should be user friendly and portable.This should not be costly and durable for long period .It should be user friendly and should be used by multiplayers .It should be an entertaining game.It should run on electricity as well.The games are played by youngsters.and the weight of machine should be less so that it can be portable.
  
 ## 1.3 Establish Functions
 SL NO.|FUNCTIONS
 -|-
-1.|Alarm should be setup to indicate the time duration.
-2.|Graphic chip should be installed to reduce the heat of the machine after longtime of usage.
-3.|The game duration should be around 5 minutes.
+1.|Activation of game.
+2.|Indication of end of game.
+3.|Number of attempts of game.
 4.|Minimum 2 attempts are provided for the user.
 
 ### Problem definition version 1.3
