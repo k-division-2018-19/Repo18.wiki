@@ -1,7 +1,7 @@
 ### Below are the identified and prioritized objectives:
 1. Gaming
 2. Portable
-3. Entertainment
+3. Controlling
 4. Cost
 ### Assign weightage for the stated objectives.
 |Objectives|Weightage|
