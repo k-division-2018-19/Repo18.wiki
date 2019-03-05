@@ -9,6 +9,7 @@ Inputs|Outputs
 | Controlling the game | 3. Display the scores|
 
 ### BLACK BOX REPRESENTATION:
+![gbd](https://user-images.githubusercontent.com/47118692/53780453-973c5280-3f2a-11e9-82d3-99656c16a9e0.PNG)
 
 ## Functions
 1.Activation of game
