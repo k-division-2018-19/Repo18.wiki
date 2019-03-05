@@ -33,9 +33,17 @@ Inputs|Outputs
 |3.|score and alarm|text|speakers|beep sound|
 
 ### CONCEPT 1:
+![01](https://user-images.githubusercontent.com/47118692/53780850-2007be00-3f2c-11e9-8890-168dc59819f1.jpeg)
 
 ### CONCEPT 2:
+![02](https://user-images.githubusercontent.com/47118692/53780855-272ecc00-3f2c-11e9-86c8-a4bb86d3fe0a.jpeg)
 
 ### CONCEPT 3:
+![03](https://user-images.githubusercontent.com/47118692/53780859-2e55da00-3f2c-11e9-8145-35eb14747757.jpeg)
 
 ### CONCEPT 4:
+![04](https://user-images.githubusercontent.com/47118692/53780867-37df4200-3f2c-11e9-863c-5093c6dee3db.jpeg)
+
+
+
+
