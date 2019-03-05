@@ -19,6 +19,7 @@ Inputs|Outputs
 3. Indication of End of game
 
 ### Function tree:
+![ft](https://user-images.githubusercontent.com/47118692/53780482-bcc95c00-3f2a-11e9-84ff-01c815e43a79.PNG)
 
 ### GLASS BOX REPRESENTATION:
 
