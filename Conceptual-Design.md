@@ -22,6 +22,8 @@ Inputs|Outputs
 ![ft](https://user-images.githubusercontent.com/47118692/53780482-bcc95c00-3f2a-11e9-84ff-01c815e43a79.PNG)
 
 ### GLASS BOX REPRESENTATION:
+![gb](https://user-images.githubusercontent.com/47118692/53780471-ae7b4000-3f2a-11e9-916e-38747b7c4f9b.PNG)
+
 
 ### Morphological chart:
 |sr.no|Functions|Mean 1|Mean 2|Mean 3|
