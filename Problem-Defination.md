@@ -22,10 +22,11 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 7|What should be the dimension of the machine?|The dimension should be around `27cm*27cm*27cm`|Identify constraint
 8|What should be the minimum number of players?|Only 1 player|Identify constraint
 9|What would be the weight of machine?|It would weigh less than 6 kg|Identify constraint
-10|what should be means of activation?|Use coin/card|Establish function
+10|what should be means of activation?|Use code/pin|Establish function
 12|How should machine should indicate game ending?|any type of indicator is prefered |Establish function
 13.|How many attempts does the game permit for the user?|2 attempts|Establish function
 14.|what should be means of controlling?|Mechanical means|Establish function
+15.|How it should interact with people?|indication or end of the game with beep|Establish function
 ## Identifying Requirements
 
 Observation from Lit.Survey|Requirements
