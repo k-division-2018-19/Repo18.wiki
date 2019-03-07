@@ -45,26 +45,28 @@ SL NO.|OBJECTIVES
 1|The machine should offer an entertaining game.
 2|The game machine should be user friendly.
 3|The game machine should be a portable one..
-4|The game machine will run a single game.
-5|The number of player is 1
+4|The game machine should be safe
 
 ## 1.2 Prioritize the identified design objectives
  
 Priority among various objects is set through a technique called Pair-wise Comparison Chart(PCC)
 
-OBJECTIVES|Machine should offer an entertaining game|Game machine should be user friendly|Game machine should be portable|TOTAL
+OBJECTIVES|Machine should offer an entertaining game|Game machine should be user friendly|Game machine should be portable|Game machine should be safe|TOTAL
 -|-|-|-|-
-Machine should offer an entertaining game|-|1|-|1
-Game machine should be user friendly|0|1|1|2
-Game machine should be portable|0|0|-|0
+Machine should offer an entertaining game|-|1|-|1|2
+Game machine should be user friendly|0|-|1|0|1
+Game machine should be portable|1|0|-|0|1
+Game machine should be safe|1|1|1|-|3
 
 Rank the objectives in order of decreasing value of importance and the list is:
-1. Game machine should be user friendly.
+1. Game machine should be safe.
 2. Machine should offer an entertaining game.
 3. Game machine should be portable.
+4. Game machine use friendly.
 
 ### Problem definition version 1.1
 The game machine should be portable one and to be entertaining so as to attract customers and it should have user friendly.
+And it should be safe.
 
 **Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:**
 
@@ -75,8 +77,8 @@ SL NO.|CONSTRAINTS
 1.| The maximum cost should not exceed 3000-4000 rupees.
 2.|The game is played by youngsters of age group 13-19 years
 3.| The game will run for 5 mins.
-4.|The dimensions of game machine should be around `27cm*27cm*27cm`
-5|The weight of the machine will be less than 6 kg
+4.|The dimensions of game machine should be around `1m*1m*1m`
+5.|The weight of the machine will be less than 6 kg
 
 ### Problem definition version 1.2
 
@@ -86,10 +88,10 @@ The Gaming machine should be user friendly and portable. This should not be cost
 SL NO.|FUNCTIONS
 -|-
 1.|pin or code is used to activate the game.
-2.|any type of indicator is preferred.
+2.|
 3.|2 attempts is given for the user.
-4|The machine is controlled mechanically
-5|it indicates the beginning oe end of the game with a beep
+4.|The machine is controlled mechanically
+5.|it indicates the beginning oe end of the game with a beep
 
 ### Problem definition version 1.3
 
