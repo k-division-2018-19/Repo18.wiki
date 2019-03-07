@@ -45,7 +45,7 @@ SL NO.|OBJECTIVES
 1|The machine should offer an entertaining game.
 2|The game machine should be user friendly.
 3|The game machine should be a portable one..
-4|The game machine should be safe
+4|
 
 ## 1.2 Prioritize the identified design objectives
  
@@ -56,7 +56,7 @@ OBJECTIVES|Machine should offer an entertaining game|Game machine should be user
 Machine should offer an entertaining game|-|1|-|1|2
 Game machine should be user friendly|0|-|1|0|1
 Game machine should be portable|1|0|-|0|1
-Game machine should be safe|1|1|1|-|3
+Game machine should be |1|1|1|-|3
 
 Rank the objectives in order of decreasing value of importance and the list is:
 1. Game machine should be safe.
