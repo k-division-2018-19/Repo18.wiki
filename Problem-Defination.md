@@ -17,7 +17,7 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 2|What type of machine you prefer?|User friendly|Establish client's objectives
 3|Machine should be portable or non-portable?|It should be portable|Establish client's objectives
 4|Would you prefer to run multiple games on machine?|No|Establish client's objectives
-5|What should be the minimum number of players?|Only 1 player|Establish client's function
+5|What should be the minimum number of players?|Only 1 player|Establish client's objective
 6|Game is played by what age group?|Mainly played by  age group 13-19 years|Identify constraint
 7|What is the budget for this machine?|Maximum 4000|Identify constraint
 8|What should be the dimension of the machine?|The dimension should be around `27cm*27cm*27cm`|Identify constraint
