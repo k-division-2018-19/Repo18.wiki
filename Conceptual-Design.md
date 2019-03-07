@@ -32,9 +32,9 @@ Inputs|Outputs
 ### Morphological chart:
 |sr.no|Functions|Mean 1|Mean 2|Mean 3|
 |-|-|-|-|-|
-|1.|Game play|LCD Screen|TFT display|Sound effect|
-|2.|Controlling|Touch|keyboard|jockey|
-|3.|score and alarm|text|speakers|beep sound|
+|1.|enter coin or code|IR sensor|light sensor|Sound effect|
+|2.|activation of the game|LED display|beep sound|music sound|
+|3.|result|visual screen|audio|mobile screen|
 
 ### CONCEPT 1:
 ![01](https://user-images.githubusercontent.com/47118692/53780850-2007be00-3f2c-11e9-8890-168dc59819f1.jpeg)
