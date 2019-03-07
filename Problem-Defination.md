@@ -20,13 +20,13 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 5|What should be the minimum number of players?|Only 1 player|Establish client's objective
 6|Game is played by what age group?|Mainly played by  age group 13-19 years|Identify constraint
 7|What is the budget for this machine?|Maximum 4000|Identify constraint
-8|What should be the dimension of the machine?|The dimension should be around `27cm*27cm*27cm`|Identify constraint
+8|What should be the dimension of the machine?|The dimension should be around `1m*1m*1m`|Identify constraint
 9|What should be the duration of the game|it should be minimum 5 mins|Identify constraint
 10|What would be the weight of machine?|It would weigh less than 6 kg|Identify constraint
 11|what should be means of activation?|Use code/pin|Establish function
 13|How should machine should indicate game ending?|any type of indicator is prefered |Establish function
-14.|How many attempts does the game permit for the user?|2 attempts|Establish function
-15.|what should be means of controlling?|Mechanical means|Establish function
+14.|How many levels to be set in a game?|3|Establish function
+15.|what should be scores declared?|On screen|Establish function
 16.|How it should interact with people?|indication or end of the game with beep|Establish function
 ## Identifying Requirements
 
@@ -74,25 +74,25 @@ And it should be safe.
 ## 1.2 Identify constraints
 SL NO.|CONSTRAINTS
 -|-
-1.| The maximum cost should not exceed 3000-4000 rupees.
+1.| The maximum cost should not exceed 6000 rupees.
 2.|The game is played by youngsters of age group 13-19 years
-3.| The game will run for 5 mins.
-4.|The dimensions of game machine should be around `1m*1m*1m`
-5.|The weight of the machine will be less than 6 kg
+3.|The dimensions of game machine should be around `1m*1m*1m`
+4.|The weight of the machine will be less than 6 kg
 
 ### Problem definition version 1.2
 
-The Gaming machine should be user friendly and portable. This should not be costly and durable for long period .It should be user friendly and should be used by single player.It should be an entertaining game.It should run on electricity as well.The games are played by youngsters and the weight of machine should be less so that it can be portable.
+The Gaming machine should be user friendly and portable. This should not be costly and durable for long period .It should be user friendly and should be used by single player.It should be an entertaining game.It should run on electricity as well.The games are played by youngsters and the weight of machine should be less so that it can be portable.The game should be played by people of age group 13-19years.
  
 ## 1.3 Establish Functions
 SL NO.|FUNCTIONS
 -|-
 1.|pin or code is used to activate the game.
-2.|
-3.|2 attempts is given for the user.
-4.|The machine is controlled mechanically
-5.|it indicates the beginning oe end of the game with a beep
+2.|Indication of start and end of game
+3.|Set difficulty level of the game.
+4.|Display of score board.
+
 
 ### Problem definition version 1.3
 
 To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. Machine should be cost efficient,we should get a best machine in less price maximum 4000. The game machine should involve a single player. The game machine is played by youngsters .Game should be activated by inserting coin or card. End of game should be indicated by an indicator. Game should be controlled by any mechanical means.
+The dificulty level has to be set.
