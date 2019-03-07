@@ -4,9 +4,9 @@ To design a portable game machine. The game machine should offer an entertaining
 ### list the inputs and outputs of the system and represent black box model:
 Inputs|Outputs
 |------|-------|
-| Power supply | 1. Screen display|
-|Insert code or pin| 2. Allow player to play the game| 
-| Controlling the game | 3. Display the scores|
+| Power supply | 1. beep sound|
+|Insert code or pin| 2. display score| 
+| Controlling the game | 3. Display the moves|
 
 ### BLACK BOX REPRESENTATION:
 ![gbd](https://user-images.githubusercontent.com/47118692/53780453-973c5280-3f2a-11e9-82d3-99656c16a9e0.PNG)
