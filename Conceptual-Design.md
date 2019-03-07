@@ -12,13 +12,13 @@ Inputs|Outputs
 ![gbd](https://user-images.githubusercontent.com/47118692/53780453-973c5280-3f2a-11e9-82d3-99656c16a9e0.PNG)
 
 ## Functions
-1. Pin or code is used to activate the game
+1.pin or code is used to activate the game.
 
-2. Any type of indicator is preferred
+2.Indication of start and end of game.
 
-3. 2 attempts is given for the user
+3.Set difficulty level of the game.
 
-4.the machine is controlled mechanically
+4.Display of score board.
 
 
 
