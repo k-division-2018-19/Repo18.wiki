@@ -33,7 +33,7 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 Observation from Lit.Survey|Requirements
 -|-
 Duration of Game machine working |The game should run for minimum 5 minutes.
-The cost of Game Machine should be less | The maximum cost should not exceed 3000-4000.
+The cost of Game Machine should be less | The maximum cost should not exceed Rs.6000.
 Number of players game machine should involve|One player.
 Remark of the clients|Machine should be Portable.
 
