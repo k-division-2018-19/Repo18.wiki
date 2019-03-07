@@ -19,7 +19,7 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 4|Would you prefer to run multiple games on machine?|No|Establish client's objectives
 5|What should be the minimum number of players?|Only 1 player|Establish client's objective
 6|Game is played by what age group?|Mainly played by  age group 13-19 years|Identify constraint
-7|What is the budget for this machine?|Maximum 4000|Identify constraint
+7|What is the budget for this machine?|Maximum 6000|Identify constraint
 8|What should be the dimension of the machine?|The dimension should be around `1m*1m*1m`|Identify constraint
 9|What should be the duration of the game|it should be minimum 5 mins|Identify constraint
 10|What would be the weight of machine?|It would weigh less than 6 kg|Identify constraint
