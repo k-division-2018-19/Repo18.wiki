@@ -5,18 +5,22 @@ To design a portable game machine. The game machine should offer an entertaining
 Inputs|Outputs
 |------|-------|
 | Power supply | 1. Screen display|
-|Insert coin or card | 2. Allow player to play the game| 
+|Insert code or pin| 2. Allow player to play the game| 
 | Controlling the game | 3. Display the scores|
 
 ### BLACK BOX REPRESENTATION:
 ![gbd](https://user-images.githubusercontent.com/47118692/53780453-973c5280-3f2a-11e9-82d3-99656c16a9e0.PNG)
 
 ## Functions
-1.Activation of game
+1.pin or code is used to activate the game
 
-2.Game controlling
+2.any type of indicator is preferred
 
-3. Indication of End of game
+3. 2 attempts is given for the user
+
+4.the machine is controlled mechanically
+
+5.it indicates the beginning of the game with beep
 
 ### Function tree:
 ![ft](https://user-images.githubusercontent.com/47118692/53780482-bcc95c00-3f2a-11e9-84ff-01c815e43a79.PNG)
