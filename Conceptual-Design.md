@@ -14,7 +14,7 @@ Inputs|Outputs
 ## Functions
 1.pin or code is used to activate the game.
 
-2.Indication of start and end of game.
+2.Game controlling.
 
 3.Set difficulty level of the game.
 
