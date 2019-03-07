@@ -17,16 +17,17 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 2|What type of machine you prefer?|User friendly|Establish client's objectives
 3|Machine should be portable or non-portable?|It should be portable|Establish client's objectives
 4|Would you prefer to run multiple games on machine?|No|Establish client's objectives
-5|Game is played by what age group?|Mainly played by  age group 13-19 years|Identify constraint
-6|What is the budget for this machine?|Maximum 4000|Identify constraint
-7|What should be the dimension of the machine?|The dimension should be around `27cm*27cm*27cm`|Identify constraint
-8|What should be the minimum number of players?|Only 1 player|Identify constraint
-9|What would be the weight of machine?|It would weigh less than 6 kg|Identify constraint
-10|what should be means of activation?|Use code/pin|Establish function
-12|How should machine should indicate game ending?|any type of indicator is prefered |Establish function
-13.|How many attempts does the game permit for the user?|2 attempts|Establish function
-14.|what should be means of controlling?|Mechanical means|Establish function
-15.|How it should interact with people?|indication or end of the game with beep|Establish function
+5|What should be the minimum number of players?|Only 1 player|Establish client's function
+6|Game is played by what age group?|Mainly played by  age group 13-19 years|Identify constraint
+7|What is the budget for this machine?|Maximum 4000|Identify constraint
+8|What should be the dimension of the machine?|The dimension should be around `27cm*27cm*27cm`|Identify constraint
+9|What should be the duration of the game|it should be minimum 5 mins|Identify constraint
+10|What would be the weight of machine?|It would weigh less than 6 kg|Identify constraint
+11|what should be means of activation?|Use code/pin|Establish function
+13|How should machine should indicate game ending?|any type of indicator is prefered |Establish function
+14.|How many attempts does the game permit for the user?|2 attempts|Establish function
+15.|what should be means of controlling?|Mechanical means|Establish function
+16.|How it should interact with people?|indication or end of the game with beep|Establish function
 ## Identifying Requirements
 
 Observation from Lit.Survey|Requirements
@@ -44,7 +45,8 @@ SL NO.|OBJECTIVES
 1|The machine should offer an entertaining game.
 2|The game machine should be user friendly.
 3|The game machine should be a portable one..
-
+4|The game machine will run a single game.
+5|The number of player is 1
 
 ## 1.2 Prioritize the identified design objectives
  
@@ -72,8 +74,9 @@ SL NO.|CONSTRAINTS
 -|-
 1.| The maximum cost should not exceed 3000-4000 rupees.
 2.|The game is played by youngsters of age group 13-19 years
-3.| The game machine should involve one player.
+3.| The game will run for 5 mins.
 4.|The dimensions of game machine should be around `27cm*27cm*27cm`
+5|The weight of the machine will be less than 6 kg
 
 ### Problem definition version 1.2
 
@@ -82,10 +85,11 @@ The Gaming machine should be user friendly and portable. This should not be cost
 ## 1.3 Establish Functions
 SL NO.|FUNCTIONS
 -|-
-1.|Activation of game.
-2.|Indication of end of game.
-3.|Controlling of game.
-
+1.|pin or code is used to activate the game.
+2.|any type of indicator is preferred.
+3.|2 attempts is given for the user.
+4|The machine is controlled mechanically
+5|it indicates the beginning oe end of the game with a beep
 
 ### Problem definition version 1.3
 
