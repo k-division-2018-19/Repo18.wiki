@@ -4,23 +4,23 @@ To design a portable game machine. The game machine should offer an entertaining
 ### list the inputs and outputs of the system and represent black box model:
 Inputs|Outputs
 |------|-------|
-| Power supply | 1. beep sound|
-|Insert code or pin| 2. display score| 
-| Controlling the game | 3. Display the moves|
+| Power supply | 1. Display screen|
+|Insert code or pin| 2. Start the game| 
+| Controlling the game | 3. Display the scores|
 
 ### BLACK BOX REPRESENTATION:
 ![gbd](https://user-images.githubusercontent.com/47118692/53780453-973c5280-3f2a-11e9-82d3-99656c16a9e0.PNG)
 
 ## Functions
-1.pin or code is used to activate the game
+1. Pin or code is used to activate the game
 
-2.any type of indicator is preferred
+2. Any type of indicator is preferred
 
 3. 2 attempts is given for the user
 
 4.the machine is controlled mechanically
 
-5.it indicates the beginning of the game with beep
+
 
 ### Function tree:
 ![ft](https://user-images.githubusercontent.com/47118692/53780482-bcc95c00-3f2a-11e9-84ff-01c815e43a79.PNG)
@@ -32,7 +32,7 @@ Inputs|Outputs
 ### Morphological chart:
 |sr.no|Functions|Mean 1|Mean 2|Mean 3|
 |-|-|-|-|-|
-|1.|enter coin or code|IR sensor|light sensor|Sound effect|
+|1.|enter pin or code|IR sensor|light sensor|Sound effect|
 |2.|activation of the game|LED display|beep sound|music sound|
 |3.|result|visual screen|audio|mobile screen|
 
