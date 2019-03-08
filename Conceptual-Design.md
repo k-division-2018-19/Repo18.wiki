@@ -9,7 +9,7 @@ Inputs|Outputs
 | Controlling the game | 3. Display the scores|
 
 ### BLACK BOX REPRESENTATION:
-![gbd](https://user-images.githubusercontent.com/47118692/53780453-973c5280-3f2a-11e9-82d3-99656c16a9e0.PNG)
+![11](https://user-images.githubusercontent.com/47118692/54046615-ec15ec80-41fa-11e9-8d2e-5d52bc82fae5.PNG)
 
 ## Functions
 1.pin or code is used to activate the game.
