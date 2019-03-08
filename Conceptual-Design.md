@@ -26,7 +26,7 @@ Inputs|Outputs
 ![10](https://user-images.githubusercontent.com/47118692/54046638-fd5ef900-41fa-11e9-9d34-91142d739169.PNG)
 
 ### GLASS BOX REPRESENTATION:
-![gb](https://user-images.githubusercontent.com/47118692/53780471-ae7b4000-3f2a-11e9-916e-38747b7c4f9b.PNG)
+![12](https://user-images.githubusercontent.com/47118692/54046654-04860700-41fb-11e9-91bb-4487ca2ab38c.PNG)
 
 
 ### Morphological chart:
