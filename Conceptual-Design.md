@@ -1,5 +1,5 @@
 ## Problem Definition:
-To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. Machine should be cost efficient,we should get a best machine in less price maximum 4000. The game machine should involve a single player. The game machine is played by youngsters .Game should be activated by inserting coin or card. End of game should be indicated by an indicator. Game should be controlled by any mechanical means.
+To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. Machine should be cost efficient,we should get a best machine in less price maximum 6000. The game machine should involve a single player. The game machine is played by youngsters .Game should be activated by inserting coin or card. End of game should be indicated by an indicator. Game should be controlled by any mechanical means.
 
 ### list the inputs and outputs of the system and represent black box model:
 Inputs|Outputs
