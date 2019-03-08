@@ -37,16 +37,16 @@ Inputs|Outputs
 |3.|result|visual screen|audio|mobile screen|
 
 ### CONCEPT 1:
-![01](https://user-images.githubusercontent.com/47118692/53780850-2007be00-3f2c-11e9-8890-168dc59819f1.jpeg)
+![](https://user-images.githubusercontent.com/47135783/54015810-de367c00-41a6-11e9-874c-4741986a6287.jpeg)
 
 ### CONCEPT 2:
-![02](https://user-images.githubusercontent.com/47118692/53780855-272ecc00-3f2c-11e9-86c8-a4bb86d3fe0a.jpeg)
+![](https://user-images.githubusercontent.com/47135783/54015934-543ae300-41a7-11e9-8d50-4bfea396b689.jpeg)
 
 ### CONCEPT 3:
-![03](https://user-images.githubusercontent.com/47118692/53780859-2e55da00-3f2c-11e9-8145-35eb14747757.jpeg)
+![](https://user-images.githubusercontent.com/47135783/54015955-70d71b00-41a7-11e9-9c37-8a7d67d64357.jpeg)
 
 ### CONCEPT 4:
-![04](https://user-images.githubusercontent.com/47118692/53780867-37df4200-3f2c-11e9-863c-5093c6dee3db.jpeg)
+![](https://user-images.githubusercontent.com/47135783/54016003-92d09d80-41a7-11e9-8db8-f3b47e1b2ed3.jpeg)
 
 
 
