@@ -23,7 +23,7 @@ Inputs|Outputs
 
 
 ### Function tree:
-![ft](https://user-images.githubusercontent.com/47118692/53780482-bcc95c00-3f2a-11e9-84ff-01c815e43a79.PNG)
+![10](https://user-images.githubusercontent.com/47118692/54046638-fd5ef900-41fa-11e9-9d34-91142d739169.PNG)
 
 ### GLASS BOX REPRESENTATION:
 ![gb](https://user-images.githubusercontent.com/47118692/53780471-ae7b4000-3f2a-11e9-916e-38747b7c4f9b.PNG)
