@@ -87,7 +87,7 @@ The Gaming machine should be user friendly and portable. This should not be cost
 SL NO.|FUNCTIONS
 -|-
 1.|pin or code is used to activate the game.
-2.|Indication of start and end of game
+2.|Interaction between game and user.
 3.|Set difficulty level of the game.
 4.|Display of score board.
 
