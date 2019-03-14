@@ -1,8 +1,8 @@
 ### Below are the identified and prioritized objectives:
 1. Hit the target
 2. Portable
-3. Controlling
-4. Cost
+3. User-friendly
+4. Entertainment
 ### Assign weightage for the stated objectives.
 |Objectives|Weightage|
 |-|-|
