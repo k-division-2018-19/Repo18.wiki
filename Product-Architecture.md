@@ -1,5 +1,5 @@
 ### Below are the identified and prioritized objectives:
-1. Gaming
+1. Hit the target
 2. Portable
 3. Controlling
 4. Cost
