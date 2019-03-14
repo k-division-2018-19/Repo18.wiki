@@ -17,7 +17,7 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
  1|What do you want machine to do?|The main purpose of machine is entertainment|Establish client's objectives
 2|What type of machine you prefer?|User friendly|Establish client's objectives
 3|Machine should be portable or non-portable?|It should be portable|Establish client's objectives
-4|Would you prefer to run multiple games on machine?|No|Establish client's objectives
+4|What is the main aim of game machine?|Main aim is to hit the goal. |Establish client's objectives
 5|What should be the minimum number of players?|Only 1 player|Establish client's objective
 6|Game is played by what age group?|Mainly played by  age group 13-19 years|Identify constraint
 7|What is the budget for this machine?|Maximum 4000|Identify constraint
@@ -28,7 +28,7 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 13|How should machine should indicate game ending?|any type of indicator is preferred |Establish function
 14.|How many levels to be set in a game?|3|Establish function
 15.|what should be scores declared?|On screen|Establish function
-16.|How it should interact with people?|indication or end of the game with beep|Establish function
+
 ## Identifying Requirements
 
 Observation from Lit.Survey|Requirements
@@ -46,7 +46,7 @@ SL NO.|OBJECTIVES
 1|The machine should offer an entertaining game.
 2|The game machine should be user friendly.
 3|The game machine should be a portable one..
-4|The game machine should be safe.
+4|The game machine should hit the goal.
 
 ## 1.2 Prioritize the identified design objectives
  
