@@ -57,10 +57,10 @@ OBJECTIVES|Machine should offer an entertaining game|Game machine should be user
 Machine should offer an entertaining game|-|1|-|1|2
 Game machine should be user friendly|0|-|1|0|1
 Game machine should be portable|1|0|-|0|1
-Game machine should be safe|1|1|1|-|3
+Game machine should be able to hit the goal.|1|1|1|-|3
 
 Rank the objectives in order of decreasing value of importance and the list is:
-1. Game machine should be safe.
+1. Game machine should be able to hit the goal.
 2. Machine should offer an entertaining game.
 3. Game machine should be portable.
 4. Game machine use friendly.
@@ -75,14 +75,14 @@ And it should be safe.
 ## 1.2 Identify constraints
 SL NO.|CONSTRAINTS
 -|-
-1.| The maximum cost should not exceed 6000 rupees.
+1.| The maximum cost should not exceed 4000 rupees.
 2.|The game is played by youngsters of age group 13-19 years
 3.|The dimensions of game machine should be around `1m*1m*1m`
 4.|The weight of the machine will be less than 6 kg
 
 ### Problem definition version 1.2
 
-The Gaming machine should be user friendly and portable. This should not be costly and durable for long period .It should be user friendly and should be used by single player.It should be an entertaining game.It should run on electricity as well.The games are played by youngsters and the weight of machine should be less so that it can be portable.The game should be played by people of age group 13-19years.
+The Gaming machine should be user friendly and portable.It must hit the goal. This should not be costly .It should be user friendly and should be used by single player.It should be an entertaining game.It should run on electricity as well.The games are played by youngsters and the weight of machine should be less so that it can be portable.The game should be played by people of age group 13-19 years.
  
 ## 1.3 Establish Functions
 SL NO.|FUNCTIONS
@@ -95,5 +95,5 @@ SL NO.|FUNCTIONS
 
 ### Problem definition version 1.3
 
-To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. Machine should be cost efficient,we should get a best machine in less price maximum 4000. The game machine should involve a single player. The game machine is played by youngsters .Game should be activated by inserting coin or card. End of game should be indicated by an indicator. Game should be controlled by any mechanical means.
+To design a portable game machine. The game machine should offer an entertaining game.It must hit the goal.The game machine runs on electricity. Machine should be cost efficient,we should get a best machine in less price maximum 4000. The game machine should involve a single player. The game machine is played by youngsters .Game should be activated by inserting pin or code. End of game should be indicated by an indicator. Game should be controlled by any mechanical means.
 The difficulty level has to be set.
