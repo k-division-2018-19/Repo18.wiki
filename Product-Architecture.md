@@ -1,17 +1,17 @@
 ### Below are the identified and prioritized objectives:
-1. Hit the target
+1. Hit the goal
 2. Portable
 3. User-friendly
 4. Entertainment
-### Assign weightage for the stated objectives.
-|Objectives|Weightage|
+### Assign weight-age for the stated objectives.
+|Objectives|Weight-age|
 |-|-|
-|Gaming|9|
+|Hit the goal|9|
 |Portable|6|
-|Controlling|8|
-|Cost|5|
+|User-friendly|8|
+|Entertainment|5|
 ### PUGH Chart
-|Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
+|Objectives|Weight-age|Design 1|Design 2|Design 3|Design 4|
 |-|-|-|-|-|-|
 |Gaming|9|Datum|0|0|0|
 |Portable|6|Datum|-|++|0|
