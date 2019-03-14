@@ -19,12 +19,12 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 4|Would you prefer to run multiple games on machine?|No|Establish client's objectives
 5|What should be the minimum number of players?|Only 1 player|Establish client's objective
 6|Game is played by what age group?|Mainly played by  age group 13-19 years|Identify constraint
-7|What is the budget for this machine?|Maximum 6000|Identify constraint
+7|What is the budget for this machine?|Maximum 4000|Identify constraint
 8|What should be the dimension of the machine?|The dimension should be around `1m*1m*1m`|Identify constraint
 9|What should be the duration of the game|it should be minimum 5 mins|Identify constraint
 10|What would be the weight of machine?|It would weigh less than 6 kg|Identify constraint
 11|what should be means of activation?|Use code/pin|Establish function
-13|How should machine should indicate game ending?|any type of indicator is prefered |Establish function
+13|How should machine should indicate game ending?|any type of indicator is preferred |Establish function
 14.|How many levels to be set in a game?|3|Establish function
 15.|what should be scores declared?|On screen|Establish function
 16.|How it should interact with people?|indication or end of the game with beep|Establish function
@@ -33,7 +33,7 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 Observation from Lit.Survey|Requirements
 -|-
 Duration of Game machine working |The game should run for minimum 5 minutes.
-The cost of Game Machine should be less | The maximum cost should not exceed Rs.6000.
+The cost of Game Machine should be less | The maximum cost should not exceed Rs.4000.
 Number of players game machine should involve|One player.
 Remark of the clients|Machine should be Portable.
 
@@ -95,4 +95,4 @@ SL NO.|FUNCTIONS
 ### Problem definition version 1.3
 
 To design a portable game machine. The game machine should offer an entertaining game which is highly efficient. The game machine runs on electricity. Machine should be cost efficient,we should get a best machine in less price maximum 4000. The game machine should involve a single player. The game machine is played by youngsters .Game should be activated by inserting coin or card. End of game should be indicated by an indicator. Game should be controlled by any mechanical means.
-The dificulty level has to be set.
+The difficulty level has to be set.
