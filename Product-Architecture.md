@@ -23,22 +23,22 @@
 ### Justification of PUGH chart
 |Design No.|Objective|Score|Justification|
 |-|-|-|-|
-|1|Gaming|D||
+|1|Hit the goal|18|Because it can hit the goal easily than datum|
+|-|Portable|6|It is easily portable |
+|-|user-friendly|0|same as datum|
+|-|Entertainment|10|since it contains defender the game becomes more entertaining.|
+|2|Hit the goal|D||
 |-|Portable|D||
-|-|Controlling|D||
-|-|Cost|D||
-|2|Gaming|0||
-|-|Portable|-6|It is very and large|
-|-|Controlling|16|It is very easy to control on touch|
-|-|Cost|-10|The components are costly|
-|3|Gaming|0||
-|-|Portable|12|It can easily fit anywhere and light in weight|
-|-|Controlling|8|Controlled by sensors while moving|
-|-|Cost|10|The components are cheap so its cost efficient|
-|4|Gaming|0||
-|-|Portable|0||
-|-|Controlling|8|Controlled by wired joystick|
-|-|Cost|5|The cost of joystick is high than other components|
+|-|user-friendly|D||
+|-|Entertainment|D||
+|3|Hit the goal|-9|Since it is bit difficult to hit goal with this concept design|
+|-|Portable|0|same as datum|
+|-|user-friendly|16|It is light weight and hence user-friendly|
+|-|Entertainment|0|same as datum|
+|4|Hit the goal|18|it is easy to hit the goal |
+|-|Portable|0|same as datum|
+|-|user-friendly|8|It looks more user-friendly|
+|-|Entertainment|-|It does not contain defender hence less entertaining|
 
 ## List of subsystems:
 |sl.no.|Subsystem|
