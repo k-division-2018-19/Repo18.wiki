@@ -13,10 +13,10 @@
 ### PUGH Chart
 |Objectives|Weight-age|Design 1|Design 2|Design 3|Design 4|
 |-|-|-|-|-|-|
-|Gaming|9|Datum|0|0|0|
-|Portable|6|Datum|-|++|0|
-|Controlling|8|Datum|++|+|+|
-|Cost|5|Datum|--|++|+|
+|Hit the goal||Datum|Datum|0|0|
+|Portable|6|++|Datum|++|0|
+|user-friendly|8|0|Datum|+|+|
+|Entertainment|5|++|Datum|++|+|
 |(+)Score||0|16|53|13|
 |(-)score||0|16|0|0|
 |Total score||0|0|53|13|
