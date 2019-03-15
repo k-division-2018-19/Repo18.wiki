@@ -13,13 +13,13 @@
 ### PUGH Chart
 |Objectives|Weight-age|Design 1|Design 2|Design 3|Design 4|
 |-|-|-|-|-|-|
-|Hit the goal||Datum|Datum|0|0|
-|Portable|6|++|Datum|++|0|
-|user-friendly|8|0|Datum|+|+|
-|Entertainment|5|++|Datum|++|+|
-|(+)Score||0|16|53|13|
-|(-)score||0|16|0|0|
-|Total score||0|0|53|13|
+|Hit the goal|9|++|Datum|-|++|
+|Portable|6|+|Datum|0|0|
+|user-friendly|8|0|Datum|++|+|
+|Entertainment|5|++|Datum|0|-|
+|(+)Score||34|0|16|26|
+|(-)score||0|0|9|5|
+|Total score||34|0|7|21|
 ### Justification of PUGH chart
 |Design No.|Objective|Score|Justification|
 |-|-|-|-|
