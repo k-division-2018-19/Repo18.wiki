@@ -1,5 +1,7 @@
 ![](https://user-images.githubusercontent.com/47351417/54584477-76512280-4a3d-11e9-8fd4-2ffc72129395.png)
 
+![](https://user-images.githubusercontent.com/47351417/54584676-01321d00-4a3e-11e9-8112-bfc58cff4622.png)
+
 ### BILL OF MATERIALS
 SI.NO.|PART NAME|Material with which part is made up of|Description about part|quantity required|fabrication process|
 |-|-|-|-|-|-|
