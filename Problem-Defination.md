@@ -24,7 +24,7 @@ Sl.no.|Questions such as|Answers|This questions helps the designer to
 8|What should be the dimension of the machine?|The dimension should be around `1m*1m*1m`|Identify constraint
 9|What should be the duration of the game|it should be minimum 5 mins|Identify constraint
 10|What would be the weight of machine?|It would weigh less than 6 kg|Identify constraint
-11|what should be means of activation?|Use code/pin|Establish function
+11|what should be means of activation?|Use code|Establish function
 13|How should machine should indicate game ending?|any type of indicator is preferred |Establish function
 14.|How many levels to be set in a game?|3|Establish function
 15.|what should be scores declared?|On screen|Establish function
@@ -87,7 +87,7 @@ The Gaming machine should be user friendly and portable.It must hit the goal. Th
 ## 1.3 Establish Functions
 SL NO.|FUNCTIONS
 -|-
-1.|pin or code is used to activate the game.
+1.| code is used to activate the game.
 2.|Interaction between game and user.
 3.|Set difficulty level of the game.
 4.|Display of score board.
