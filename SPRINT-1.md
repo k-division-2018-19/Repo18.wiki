@@ -1,22 +1,20 @@
 ### Fabrication
--------------------------------------------------------------------------------
+***
+
  This sprint consists of making the bot using chase,wheels and foam sheet.
 
 ### Interaction with subsystem
---------------------------------------------------------------------------------
+***
 
-### Program 
-----------------------------------------------------------------------------------
+
+
+### Program
 #include<Servo.h>
-
 Servo s1;
-
 int pos1=90;
-
 void setup() 
 {
   // put your setup code here, to run once:
- 
   pinMode(8,OUTPUT);
   pinMode(9,OUTPUT);
   pinMode(10,OUTPUT);
@@ -27,6 +25,7 @@ void setup()
   s1.attach(2);
   s1.write(0);
 }
+
 void loop()
 {
   // put your main code here, to run repeatedly:
