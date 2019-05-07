@@ -1,9 +1,8 @@
-### Fabrication----
-
-  This sprint consists of making the bot using chase,wheels and foam sheet.
-
-### Interaction with subsystem-----
-
+### Fabrication
+ This sprint consists of making the bot using chase,wheels and foam sheet.
+-------
+### Interaction with subsystem
+-------
 ### Program 
 
 #include<Servo.h>
