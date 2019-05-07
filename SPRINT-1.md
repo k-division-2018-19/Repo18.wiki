@@ -1,15 +1,15 @@
 ### Fabrication:
-     This sprint consists of making the bot using chase,wheels,foam sheet and card sheet.
+This sprint consists of making the bot using chase,wheels,foam sheet and card sheet.
 
 ### Interaction with subsystem:
-     The subsystem contains spatial interaction with the subsystem 2,as the bot is made will be made to run on the plywood board containing goal and the defender. 
+ The subsystem contains spatial interaction with the subsystem 2,as the bot is made will be made to run on the plywood board containing goal and the defender. 
 
 ### Program:
 
 #include<Servo.h>
-Servo s1;
-int pos1=90;
-void setup() 
+ Servo s1;
+ int pos1=90;
+ void setup() 
 {
   // put your setup code here, to run once:
   pinMode(8,OUTPUT);
