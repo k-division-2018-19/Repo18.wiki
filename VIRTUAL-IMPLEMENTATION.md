@@ -15,7 +15,9 @@ SI.NO.|PART NAME|Material with which part is made up of|Description about part|q
 |2.|IR sensors|Pyroelectric material|Obstacle avoider|1|-|
 |3.|LED Lights|gallium arsenide|Blinking light|4|-|
 |4.|Connecting wires|-|-|-|
+## SUBSYSTEM 3:
 ### Flow chart:
+![flow chart](https://user-images.githubusercontent.com/47118692/57271348-c72fdf80-70ac-11e9-8ac0-6e0dbf5bb1a5.PNG)
 
 ### CIRCUIT-DIAGRAM
 ![circuit](https://user-images.githubusercontent.com/47118692/57271107-cc405f00-70ab-11e9-8e28-8f69e949a69a.PNG)
