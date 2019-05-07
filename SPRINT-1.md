@@ -1,12 +1,17 @@
 ### Fabrication
   This sprint consists of making the bot using chase,wheels and foam sheet.
 
+### Interaction with subsyste,
+
 
 ### Program 
 
 #include<Servo.h>
+
 Servo s1;
+
 int pos1=90;
+
 void setup() {
   // put your setup code here, to run once:
  
