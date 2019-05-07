@@ -2,7 +2,8 @@
 SUBSYSTEM 1:INPUT UNIT
 
 ### FLOW-CHAT
-![](https://user-images.githubusercontent.com/47351417/54584477-76512280-4a3d-11e9-8fd4-2ffc72129395.png)
+![sub](https://user-images.githubusercontent.com/47351417/57308304-c5453b00-7103-11e9-810a-1596ce168219.jpg)
+
 
 
 ### CIRCUIT-DIAGRAM
