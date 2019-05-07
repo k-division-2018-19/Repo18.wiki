@@ -15,12 +15,14 @@ SI.NO.|PART NAME|Material with which part is made up of|Description about part|q
 |2.|IR sensors|Pyroelectric material|Obstacle avoider|1|-|
 |3.|LED Lights|gallium arsenide|Blinking light|4|-|
 |4.|Connecting wires|-|-|-|
-### CIRCUIT-DIAGRAM
+### Flow chart:
 
+### CIRCUIT-DIAGRAM
+![circuit](https://user-images.githubusercontent.com/47118692/57271107-cc405f00-70ab-11e9-8e28-8f69e949a69a.PNG)
 ### BILL OF MATERIALS
 SI.NO.|PART NAME|Material with which part is made up of|Description about part|quantity required|fabrication process|
 |-|-|-|-|-|-|
 |1.|Micro controller|Arduino uno|-|1|-|
 |2.|Buttons|Panel mount|Used as switch|1|-|
 |3.|Potientiometer|-|power control|1|-|
-|4.|Connecting wires|-|20|-|
+|4.|Connecting wires|-|used for connections|-|
