@@ -48,7 +48,8 @@
 |3|End of Game|
 
 ### SELECTED DESIGN
-![WhatsApp Image 2019-03-08 at 1 15 42 PM(2)](https://user-images.githubusercontent.com/47135783/57353941-bacc8500-7187-11e9-8070-93281b8f51ab.jpeg)
+
+![WhatsApp Image 2019-03-08 at 1 15 42 PM(1)](https://user-images.githubusercontent.com/47135783/57356054-1a795f00-718d-11e9-9ef3-89f7167e0046.jpeg)
 
 #System Interaction Table 
 System Interaction 1
