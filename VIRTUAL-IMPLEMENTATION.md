@@ -1,8 +1,8 @@
 
 SUBSYSTEM 1:INPUT UNIT
 
-### FLOW-CHAT
-![SUB2](https://user-images.githubusercontent.com/47351417/57309264-6680c100-7105-11e9-82c2-10a73c432338.jpg)
+### FLOW-CHART
+
 
 
 
