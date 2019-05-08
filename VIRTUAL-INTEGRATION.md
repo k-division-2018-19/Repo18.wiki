@@ -22,3 +22,8 @@ SI.NO.|PART NAME|Material with which part is made up of|Description about part|q
 |13.|Buttons|Panel mount|Used as switch|1|-|
 |14.|Potientiometer|-|power control|1|-|
 |15.|Connecting wires|-|used for connections|20|
+
+
+## Image
+
+![WhatsApp Image 2019-05-08 at 12 47 27 PM](https://user-images.githubusercontent.com/47135783/57357018-852b9a00-718f-11e9-9cf1-c13bcfbc9307.jpeg)
