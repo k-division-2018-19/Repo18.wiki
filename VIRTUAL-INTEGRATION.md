@@ -1,5 +1,6 @@
 ## Flow chart of entire system
-
+![f1](https://user-images.githubusercontent.com/47135783/57348510-efcedc80-7173-11e9-9bec-4d8cec81f217.png)
+![f2](https://user-images.githubusercontent.com/47135783/57348538-0c6b1480-7174-11e9-89bc-cf28895cf854.png)
 ## Circuit of entire system
 ![cir](https://user-images.githubusercontent.com/47135783/57346217-51d71400-716b-11e9-866f-170e5d729e9b.png)
 
