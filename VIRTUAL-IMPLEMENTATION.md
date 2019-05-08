@@ -1,21 +1,46 @@
 
-SUBSYSTEM 1:INPUT UNIT
+SUBSYSTEM 1:
+### 3D-Model
+
 
 ### FLOW-CHART
-
+![Bot control flowchart](https://user-images.githubusercontent.com/47135783/57343125-b2f8ea80-715f-11e9-9cbe-9d8432485a08.png)
 
 
 
 ### CIRCUIT-DIAGRAM
-![](https://user-images.githubusercontent.com/47351417/54584676-01321d00-4a3e-11e9-8112-bfc58cff4622.png)
+![circuit](https://user-images.githubusercontent.com/47135783/57343288-59dd8680-7160-11e9-9f04-4b6d340c03a2.png)
 
 ### BILL OF MATERIALS
 SI.NO.|PART NAME|Material with which part is made up of|Description about part|quantity required|fabrication process|
 |-|-|-|-|-|-|
 |1.|Micro controller|Arduino mega|AT2560|1|-|
-|2.|IR sensors|Pyroelectric material|Obstacle avoider|1|-|
-|3.|LED Lights|gallium arsenide|Blinking light|4|-|
+|2.|DC Motor|-|60 rpm|3|-|
+|3.|2-channel relay|-|to switch dc motor direction|3|-|
 |4.|Connecting wires|-|-|-|
+|5.|Bluetooth Module|-|HC-05|1||-|
+|6.|Servo motor|-|-|1|-|
+|7.|Battery|-|12 V/1.3 A|1|-|
+
+## SUBSYSTEM 2:
+
+### 3D-Model
+
+![defender 3d model](https://user-images.githubusercontent.com/47135783/57344216-f48b9480-7163-11e9-83c2-4538aeec30ef.png)
+
+### FLOWCHART:
+
+### Circuit:
+![defender flowchart](https://user-images.githubusercontent.com/47135783/57344143-99f23880-7163-11e9-9ac8-85ec849e0245.png)
+
+### Bill of materials
+SI.NO.|PART NAME|Material with which part is made up of|Description about part|quantity required|fabrication process|
+|-|-|-|-|-|-|
+|1.|Micro controller|Arduino nano|AT328|1|-|
+|2.|DC Motor|-|60 rpm|3|-|
+|3.|2-channel relay|-|to switch dc motor direction|3|-|
+|4.|Connecting wires|-|-|-|
+
 ## SUBSYSTEM 3:
 ### Flow chart:
 ![flow chart](https://user-images.githubusercontent.com/47118692/57271348-c72fdf80-70ac-11e9-8ac0-6e0dbf5bb1a5.PNG)
