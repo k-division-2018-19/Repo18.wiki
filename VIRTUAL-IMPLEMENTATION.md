@@ -1,6 +1,8 @@
 
 SUBSYSTEM 1:
 ### 3D-Model
+![new bot](https://user-images.githubusercontent.com/47135783/57344818-4b926900-7166-11e9-912d-70329c5340db.png)
+![arm](https://user-images.githubusercontent.com/47135783/57344869-7f6d8e80-7166-11e9-957a-cb1ffddc02d6.png)
 
 
 ### FLOW-CHART
@@ -21,6 +23,7 @@ SI.NO.|PART NAME|Material with which part is made up of|Description about part|q
 |5.|Bluetooth Module|-|HC-05|1||-|
 |6.|Servo motor|-|-|1|-|
 |7.|Battery|-|12 V/1.3 A|1|-|
+|8.|Foam sheet|-|-|40 x 30 cm|-|
 
 ## SUBSYSTEM 2:
 
@@ -40,6 +43,8 @@ SI.NO.|PART NAME|Material with which part is made up of|Description about part|q
 |2.|DC Motor|-|60 rpm|3|-|
 |3.|2-channel relay|-|to switch dc motor direction|3|-|
 |4.|Connecting wires|-|-|-|
+|5.|Plywood|-|-|4x2|-|
+|6.|Foam sheet|-|-|20x30|-|
 
 ## SUBSYSTEM 3:
 ### Flow chart:
